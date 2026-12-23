@@ -67,8 +67,8 @@ lastUpdated: 2026-07-09
 2. 파일 중간쯤에 있는 **Code formatting requirements** 헤더를 찾습니다.
 3. 해당 헤더 아래의 마지막 글머리 기호로 다음 내용을 추가합니다.
 
-   ```plaintext
-   All new TypeScript should contain TSDocs comments for documentation purposes.
+   ```markdown
+   - 새 TypeScript 코드에는 문서화를 위한 TSDoc 주석을 작성해야 합니다.
    ```
 
 파일이 자동으로 저장되어 사용할 준비가 됩니다.
@@ -83,7 +83,7 @@ lastUpdated: 2026-07-09
 1. 다음 프롬프트로 지침 파일을 사용하여 새 요구 사항에 맞게 코드를 업데이트하도록 Copilot에 요청합니다.
 
    ```plaintext
-   We just updated our instructions and code guidance. Can you please update the code you generated to match that guidance?
+   방금 지침과 코드 작성 가이드를 업데이트했습니다. 생성한 코드를 이 지침에 맞게 수정해 주십시오.
    ```
 
 2. 오른쪽 위의 **Changes**를 선택하여 코드 변경 내용을 엽니다.

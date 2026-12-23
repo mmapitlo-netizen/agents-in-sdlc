@@ -18,7 +18,7 @@ lastUpdated: 2026-10-12
 
 제목 표시줄에서 **Build a space quiz**를 선택하여 프로젝트 및 세션 메뉴를 엽니다.
 
-![Build a space quiz 제목 메뉴 일러스트레이션. space-quiz 프로젝트의 폴더 세션을 식별하고 경로, 원격 제어, 이름, 중첩 세션, 세션 ID, 공유, 보관 및 삭제 컨트롤을 제공합니다.](../../../_images/first-steps-app-project-details.svg)
+![Build a space quiz 제목 메뉴를 보여 주는 일러스트레이션입니다. space-quiz 폴더의 세션을 식별하고 경로, 원격 제어, 이름 변경, 중첩 세션, 세션 ID, 공유, 보관, 삭제 컨트롤을 제공합니다.](../../../_images/first-steps-app-project-details.svg)
 
 이 메뉴는 세션에서 작업 중인 프로젝트를 식별하고 세션 관리 컨트롤을 제공합니다.
 
@@ -51,7 +51,7 @@ lastUpdated: 2026-10-12
 통합 브라우저는 실제 브라우저이므로 에이전트가 퀴즈를 조작하고 동작을 검증할 수 있습니다. 다음 프롬프트를 보냅니다.
 
 ```plaintext
-Run a browser-level smoke test for the quiz in the integrated browser. Check keyboard navigation, score updates, correct and incorrect feedback, and the results screen. Fix any failures, then report what passed.
+통합 브라우저에서 퀴즈의 브라우저 수준 스모크 테스트를 실행하십시오. 키보드 탐색, 점수 업데이트, 정답 및 오답 피드백, 결과 화면을 확인하십시오. 실패한 항목을 수정한 뒤 통과한 항목을 보고하십시오.
 ```
 
 1. 에이전트가 문제를 풀어 가는 동안 통합 브라우저를 지켜봅니다.

@@ -91,7 +91,7 @@ Azure를 사용해 Backer Concierge를 호스팅하고 Copilot CLI로 작업을 
 1. Copilot CLI로 돌아가 다음을 입력합니다.
 
     ```text
-    Install the project dependencies, seed the database, then run the existing db:export script. Show me the command output and summarize the shape and grounding limits of db/catalog.json.
+    프로젝트 의존성을 설치하고 데이터베이스를 시드한 다음 기존 db:export 스크립트를 실행하십시오. 명령 출력을 보여 주고 db/catalog.json의 구조와 근거로 사용할 수 있는 범위를 요약하십시오.
     ```
 
     Copilot은 다음에 해당하는 명령을 실행해야 합니다.
@@ -126,7 +126,7 @@ Copilot이 Azure 리소스를 만들거나 에이전트 코드를 추가하기 �
 1. Copilot에 프로젝트 생성을 요청합니다. 리소스 생성을 승인하기 전에 선택한 구독, 지역, 할당량, 예상 비용을 확인합니다.
 
     ```text
-    Use the Microsoft Foundry Skill to create a public Foundry project for this project. Use the resource group rg-tailspin-toys and project name tailspin-toys.
+    Microsoft Foundry Skill을 사용해 이 프로젝트의 공용 Foundry 프로젝트를 만드십시오. 리소스 그룹은 rg-tailspin-toys, 프로젝트 이름은 tailspin-toys로 지정하십시오.
     ```
 
     ![공개 Foundry 프로젝트 생성하기](../../../../_images/cli-8-create-foundry-project.png)
@@ -134,7 +134,7 @@ Copilot이 Azure 리소스를 만들거나 에이전트 코드를 추가하기 �
 2. 프로젝트가 준비되면 Copilot에 모델 추천을 요청합니다.
 
     ```text
-    Use the Microsoft Foundry Skill to recommend two or three current chat models available in the tailspin-toys project for the Backer Concierge acceptance criteria in the issue titled "Add a Backer Concierge assistant for catalog questions". Prioritize low latency, instruction following, grounding fidelity, available quota, and models that aren't approaching retirement. There is no complex math or multi-step planning. Explain the tradeoffs and wait for me to choose a model from the recommended options.
+    Microsoft Foundry Skill을 사용해 "카탈로그 질문을 위한 Backer Concierge 도우미 추가"라는 제목의 이슈에 명시된 Backer Concierge 승인 기준을 충족하는 현재 사용 가능한 채팅 모델 두세 개를 tailspin-toys 프로젝트에서 추천하십시오. 지연 시간이 짧고, 지침을 잘 따르며, 근거 충실도가 높고, 사용 가능한 할당량이 충분하며, 지원 종료가 임박하지 않은 모델을 우선하십시오. 복잡한 수학 계산이나 여러 단계의 계획은 필요하지 않습니다. 장단점을 설명하고 추천 옵션 중 제가 모델을 선택할 때까지 기다리십시오.
     ```
 
     Copilot이 추천 옵션 중에서 모델을 선택하도록 요청할 수 있습니다.
@@ -146,7 +146,7 @@ Copilot이 Azure 리소스를 만들거나 에이전트 코드를 추가하기 �
 3. 추천 옵션 중에서 모델을 선택한 뒤 Copilot에 선택한 모델의 배포를 요청합니다. 배포를 승인하기 전에 용량과 비용을 검토합니다.
 
     ```text
-    Deploy the model we selected to the tailspin-toys Foundry project and use the model name as the deployment name. Choose an SKU with available quota, ask me to confirm the capacity before deployment. After deployment, show me the deployment status.
+    선택한 모델을 tailspin-toys Foundry 프로젝트에 배포하고 모델 이름을 배포 이름으로 사용하십시오. 사용 가능한 할당량이 있는 SKU를 선택하고, 배포 전에 용량을 확인해 달라고 요청하십시오. 배포가 끝나면 상태를 보여 주십시오.
     ```
 
     ![선택한 모델 배포하기](../../../../_images/cli-8-deploy-foundry-model.png)
@@ -195,7 +195,7 @@ Copilot이 Azure 리소스를 만들거나 에이전트 코드를 추가하기 �
 4. Copilot CLI로 돌아가 다음을 입력합니다.
 
     ```text
-    Use the Microsoft Foundry Skill to test my deployed model directly in the tailspin-toys project without creating an agent. Ground it with content from @db/catalog.json and ask: "I love puzzle games about tracking down bugs. What should I back, and how much funding has it raised?" Show me the response and useful metadata like tokens used and response time (only if you can obtain it). Do not change files or create resources.
+    Microsoft Foundry Skill을 사용해 에이전트를 만들지 않고 tailspin-toys 프로젝트에서 배포된 모델을 직접 테스트하십시오. @db/catalog.json의 콘텐츠를 근거로 사용하고 다음과 같이 질문하십시오. "버그를 찾아내는 퍼즐 게임을 정말 좋아합니다. 어떤 게임을 후원하면 좋고, 지금까지 모금한 금액은 얼마인가요?" 응답과 사용 토큰 수, 응답 시간 등 유용한 메타데이터를 보여 주십시오(확인할 수 있는 경우에만). 파일을 변경하거나 리소스를 만들지 마십시오.
     ```
 
     ![실제 카탈로그 게임을 추천하고 모금 데이터가 없다고 안내하는 Foundry 모델 응답](../../../../_images/cli-8-foundry-agent-response.png)

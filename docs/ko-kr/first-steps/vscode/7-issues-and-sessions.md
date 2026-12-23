@@ -19,7 +19,7 @@ GitHub MCP를 활성화하면 Copilot이 채팅에서 직접 이슈를 만들고
 다음 프롬프트를 보냅니다.
 
 ```plaintext
-Review the space quiz and suggest three focused feature ideas. Use the GitHub tools to create a separate issue for each with a clear title, user-focused description, and acceptance criteria. Do not implement them yet.
+Space Quiz를 검토하고 범위가 명확한 기능 아이디어 세 가지를 제안하십시오. GitHub 도구를 사용해 각 아이디어마다 명확한 제목, 사용자를 중심으로 한 설명, 승인 기준이 포함된 이슈를 별도로 만드십시오. 아직 구현하지 마십시오.
 ```
 
 ## 이슈 하나 구현하기

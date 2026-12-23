@@ -21,7 +21,7 @@ Plan 모드는 파일을 변경하지 않고 워크스페이스를 조사하여 
 3. 다음 프롬프트로 다음 기능을 설명하고 Copilot이 워크스페이스를 조사하게 합니다.
 
    ```plaintext
-   Plan how to add a review screen that shows every question with the answer I chose. Investigate the existing quiz, list the changes you would make, call out accessibility and single-file risks, and stop before editing.
+   선택한 답변과 함께 모든 문제를 표시하는 검토 화면을 추가할 계획을 세우십시오. 기존 퀴즈를 조사하고 변경할 항목을 나열하고 접근성과 단일 파일에 관련된 위험을 짚은 다음, 편집하기 전에 멈추십시오.
    ```
 
 4. 계획을 읽고 수정을 요청한 다음 **Agent**로 다시 전환하여 구현합니다.
